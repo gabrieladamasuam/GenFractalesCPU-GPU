@@ -1,0 +1,2 @@
+width,height,max_iter,x_min,x_max,y_min,y_max,device_name
+800,600,500,-2.0,1.0,-1.5,1.5,cuda
